@@ -211,25 +211,26 @@ footer {
     transform: scale(1.05);
 }
 
-footer{
+footer {
 
     background-color: var(--caramel);
 }
-.container-footer{
-margin: 50px 204px 50px 204px;
 
-    
+.container-footer {
+    margin: 50px 204px 50px 204px;
+
+
 }
 
-#layers-footer{
+#layers-footer {
     display: flex;
     justify-content: space-between;
 }
 
-.logo-footer{
-height: 20px;
-
+.logo-footer {
+    height: 20px;
 }
+
 @media and (max-width: 430px) {
     .card {
         width: 90%;
@@ -260,8 +261,9 @@ height: 20px;
         height: 300px;
         position: relative
     }
-.barra-navegacao {
-    flex-direction: column;
-    align-items: center;
-    height: auto;
-}
+
+    .barra-navegacao {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
