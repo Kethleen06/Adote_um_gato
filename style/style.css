@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Gruppo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Roboto+Slab:wght@100..900&family=Stack+Sans+Notch:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;700&display=swap');
+
+:root {
+
+    --quadrado: #272635ff;
+    --caramel: #c08552ff;
+    --caput-mortuum: rgb(78, 53, 32);
+    --raw-umber: #895737ff;
+    --desert-sand: #dab49dff;
+    --linen: #f3e9dcff;
+    --caput: #5e3023ff;
+    --fundo: rgb(48, 35, 23);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.card {
+    width: 250px;
+    background-color: var(--caput-mortuum) !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 18px;
+    border-radius: 20px !important;
+    font-family: "Momo Trust Display", sans-serif;
+    color: gainsboro !important;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    transform: scale(1.03);
+    transition: all 0.3s ease;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.descricao {
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 15px;
+    text-align: center;
+    padding: 10px 15px;
+    color: #dcdcdc;
+}
+
+#card-container {
+    background-color: var(--cor_secundaria);
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 30px 0;
+}
+
+.card button {
+    width: 100%;
+    padding: 8px;
+    color: var(--cor_primaria);
+    border-radius: 0 0 15px 15px;
+    font-family: "Momo Trust Display", sans-serif;
+    background-color: var(--caput-mortuum);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card button:hover {
+    background-color: #75523b;
+    transform: scale(1.05);
+}
+
+/* Banner */
+.banner {
+    width: 100%;
+    height: 500px;
+    background: url("/assets/banner_gato.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.banner-content {
+    text-align: center;
+    color: white;
+    font-family: "Momo Trust Display", sans-serif;
+    max-width: 700px;
+    padding: 20px;
+    width: 100%;
+}
+
+.banner button {
+    position: absolute;
+    left: 30px;
+    bottom: 60px;
+    padding: 12px 25px;
+    background-color: rgb(34, 28, 10);
+    color: var(--cor_primaria);
+    font-family: "Momo Trust Display", sans-serif;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.banner button:hover {
+    background-color: #473e31;
+    transform: scale(1.05);
+}
+
+main {
+    background-color: var(--fundo);
+}
+
+footer {
+
+    background-color: var(--caput-mortuum);
+}
+
+/* Modal de fundo */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caixa do formulário */
+.modal-content {
+    background-color: var(--caput-mortuum);
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    color: white;
+    font-family: "Roboto Condensed", sans-serif;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+/* Botão de fechar */
+.fechar {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.fechar:hover {
+    color: #dab49d;
+}
+
+/* Estilos dos inputs */
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-content label {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.modal-content input {
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+/* Botão de envio */
+.modal-content button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: var(--caput);
+    color: var(--linen);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.modal-content button:hover {
+    background-color: #754c34;
+    transform: scale(1.05);
+}
+
+footer{
+
+    background-color: var(--caramel);
+}
+.container-footer{
+margin: 50px 204px 50px 204px;
+
+    
+}
+
+#layers-footer{
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-footer{
+height: 20px;
+
+}
+@media and (max-width: 430px) {
+    .card {
+        width: 90%;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+
+    .banner {
+        display: flex;
+        flex-direction: column;
+        height: 300px;
+        position: relative;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+
+    }
+
+    .banner button {
+        left: 15px;
+        bottom: 30px;
+        padding: 10px 20px;
+        display: flex;
+        flex-direction: column;
+        height: 300px;
+        position: relative
+    }
+.barra-navegacao {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
